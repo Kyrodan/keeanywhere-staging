@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Advanced topics | KeeAnywhere</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Advanced topics" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Account storage, opening by URL, backups and offline caching" />
+<meta property="og:description" content="Account storage, opening by URL, backups and offline caching" />
+<link rel="canonical" href="https://staging.keeanywhere.de/use/advanced_topics.html" />
+<meta property="og:url" content="https://staging.keeanywhere.de/use/advanced_topics.html" />
+<meta property="og:site_name" content="KeeAnywhere" />
+<meta property="og:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-04T11:20:34+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="twitter:title" content="Advanced topics" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-04T11:20:34+00:00","datePublished":"2026-12-04T11:20:34+00:00","description":"Account storage, opening by URL, backups and offline caching","headline":"Advanced topics","image":"https://staging.keeanywhere.de/assets/images/social-preview.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://staging.keeanywhere.de/use/advanced_topics.html"},"url":"https://staging.keeanywhere.de/use/advanced_topics.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  <!-- staging build (staging.keeanywhere.de): keep it out of search engines -->
+  <meta name="robots" content="noindex, nofollow">
+  
+  
+  <!-- Mastodon shows the author of shared links -->
+  <meta name="fediverse:creator" content="@kyrodan@mastodon.social">
+  
+  
+  <!-- Mastodon verifies the website link in the profile (green check mark) -->
+  <link rel="me" href="https://mastodon.social/@kyrodan">
+  
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#103f5f">
+  <script>
+    /* Apply stored theme (light/dark) before rendering to avoid flashing. */
+    (function () {
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=53024333928879cc0261578a9e1cd6e047376e0f">
+  <script src="/assets/js/site.js?v=53024333928879cc0261578a9e1cd6e047376e0f" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  
+  <div class="staging-note" role="note">Preview (staging) - not the published website. <a href="https://keeanywhere.de/use/advanced_topics.html">Open on keeanywhere.de</a></div>
+  
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/images/KeeAnywhere.svg" width="40" height="40" alt="">
+        <span>KeeAnywhere</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main">
+        <a class="nav-item active" href="/use/start" aria-current="page">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-icon header-github" href="https://github.com/Kyrodan/KeeAnywhere" target="_blank" rel="noopener noreferrer" aria-label="KeeAnywhere on GitHub (opens in new tab)" title="KeeAnywhere on GitHub"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <button type="button" id="theme-toggle" class="header-icon theme-toggle" hidden><svg class="icon icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg><svg class="icon icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+        <a class="btn-install" href="/install"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="btn-install-text">Install</span><span class="sr-only btn-install-sr"> KeeAnywhere</span></a>
+
+        <details class="nav-mobile">
+          <summary aria-label="Menu"></summary>
+          <nav aria-label="Main">
+            <a class="nav-item active" href="/use/start" aria-current="page">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="page-banner">
+    <div class="container">
+      <h1 class="project-name">Advanced topics</h1>
+      
+      <p class="project-tagline">Account storage, opening by URL, backups and offline caching</p>
+      
+    </div>
+  </div>
+  
+
+  <main id="content" class="container main-content">
+    
+    <div class="docs">
+  <aside class="docs-sidebar" aria-label="Documentation">
+    <nav class="toc">
+      <div class="toc-title">Contents</div>
+      <ul class="toc-list">
+  <li><a class="" href="/use/start">Overview</a></li>
+  <li><a class="" href="/use/first_use">First use</a></li>
+  <li><a class="active" href="/use/advanced_topics" aria-current="page">Advanced topics</a></li>
+  <li><a class="" href="/use/faq">FAQ</a></li>
+  <li><a class="" href="/use/troubleshooting">Troubleshooting</a></li>
+  <li><a class="" href="/use/known_issues">Known issues</a></li>
+  <li><a class="" href="/use/url_specification">URL specification</a></li>
+</ul>
+
+    </nav>
+  </aside>
+
+  <div class="docs-content">
+    <details class="toc-mobile">
+      <summary>Contents</summary>
+      <ul class="toc-list">
+  <li><a class="" href="/use/start">Overview</a></li>
+  <li><a class="" href="/use/first_use">First use</a></li>
+  <li><a class="active" href="/use/advanced_topics" aria-current="page">Advanced topics</a></li>
+  <li><a class="" href="/use/faq">FAQ</a></li>
+  <li><a class="" href="/use/troubleshooting">Troubleshooting</a></li>
+  <li><a class="" href="/use/known_issues">Known issues</a></li>
+  <li><a class="" href="/use/url_specification">URL specification</a></li>
+</ul>
+
+    </details>
+
+    <nav class="page-toc" aria-label="On this page">
+  <p>On this page</p>
+
+<ul id="markdown-toc">
+  <li><a href="#which-account-storage-location-should-i-choose" id="markdown-toc-which-account-storage-location-should-i-choose">Which account storage location should I choose?</a></li>
+  <li><a href="#open-database-by-url" id="markdown-toc-open-database-by-url">Open database by URL</a></li>
+  <li><a href="#open-automatically" id="markdown-toc-open-automatically">Opening databases automatically (KeeAutoExec, triggers, command line)</a></li>
+  <li><a href="#rename-an-account" id="markdown-toc-rename-an-account">Rename an account</a></li>
+  <li><a href="#edit-account" id="markdown-toc-edit-account">Edit an account</a></li>
+  <li><a href="#using-a-proxy" id="markdown-toc-using-a-proxy">Using a proxy</a></li>
+  <li><a href="#how-it-works" id="markdown-toc-how-it-works">How KeeAnywhere accesses your cloud storage</a></li>
+  <li><a href="#synchronization" id="markdown-toc-synchronization">Synchronization</a></li>
+  <li><a href="#automatic-backup" id="markdown-toc-automatic-backup">Automatic backup</a></li>
+  <li><a href="#offline-caching" id="markdown-toc-offline-caching">Offline caching</a></li>
+</ul>
+
+</nav>
+
+<h2 id="which-account-storage-location-should-i-choose">Which account storage location should I choose?</h2>
+<p>KeeAnywhere has several options where to store account details. These details <strong>do not</strong> contain your password. But it contains an user specific authorization key (secret) that is created when you allow KeeAnywhere to access your cloud storage.</p>
+
+<p>Options:</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Local User Secure Store</code> (<em>default</em>) stores account details in <code class="language-plaintext highlighter-rouge">%APPDATA%\KeePass\KeeAnywhere.Accounts.json</code> (Linux: <code class="language-plaintext highlighter-rouge">~/.config/KeePass/KeeAnywhere.Accounts.json</code>). All secrets are encrypted and can only be accessed by the currently logged in user (like in <code class="language-plaintext highlighter-rouge">Windows Credential Manager</code> but without limitations in length).</li>
+  <li><code class="language-plaintext highlighter-rouge">KeePass Configuration</code> stores account details in <code class="language-plaintext highlighter-rouge">KeePass.config.xml</code> file. This option is dedicated to “portable solutions” (= without the need to install KeeAnywhere on your computer). If you connect KeeAnywhere to a cloud provider, a token (a kind of secret) is issued by the cloud provider which - in conjunction with a secret App-ID is used to access your cloud storage. This secret is <strong>not</strong> your password. But: <strong>All tokens are stored in clear text (unencrypted). Keep this in mind if you share your <code class="language-plaintext highlighter-rouge">KeePass.config.xml</code>.</strong> This is a trade-off-decision between simple usability and lower security.</li>
+  <li><code class="language-plaintext highlighter-rouge">Windows Credential Manager</code> (<em>deprecated</em>, Windows only) stores account details in the credential manager of your current computer. Secrets are encrypted and can only be accessed by the currently logged in user. This option is deprecated since Version 1.3.0 and cannot be used anymore: It has limitations in the length of stored secrets which gets exceeded by some providers.</li>
+</ul>
+
+<p>With <code class="language-plaintext highlighter-rouge">Local User Secure Store</code> the accounts belong to the current <strong>user</strong>: if several users (or computers) use the same KeePass installation, each of them has to add the account in KeeAnywhere on their own. For a shared (portable) installation you can use <code class="language-plaintext highlighter-rouge">KeePass Configuration</code> instead - keep in mind that the tokens are stored unencrypted then.</p>
+
+<h2 id="open-database-by-url">Open database by URL</h2>
+<p>All accessible databases can be opened by its special URL. This URL can be determined e.g. via <code class="language-plaintext highlighter-rouge">Open from Cloud Drive...</code> dialog. It can be used widely in KeePass for e.g. Synchronisation, Triggers, Open URL, etc. You do not need to provide Username and Password if possible - just leave these fields blank.</p>
+
+<p>Details of this URL scheme can be found in the <a href="url_specification">URL Specification</a>.</p>
+
+<h2 id="open-automatically">Opening databases automatically (KeeAutoExec, triggers, command line)</h2>
+<p>When KeePass opens a URL automatically, it may show the <code class="language-plaintext highlighter-rouge">Open URL</code> dialog or ask for server credentials, although KeeAnywhere doesn’t need any (this behavior is part of KeePass, not of KeeAnywhere). Depending on how the database is opened:</p>
+
+<ul>
+  <li><strong>KeeAutoExec plugin:</strong> add the string fields <code class="language-plaintext highlighter-rouge">IocUserName</code> and <code class="language-plaintext highlighter-rouge">IocPassword</code> with any non-empty value (e.g. <code class="language-plaintext highlighter-rouge">.</code>) to the AutoOpen entry - KeeAutoExec then skips the dialog.</li>
+  <li><strong>Command line or shortcut:</strong> add the parameter <code class="language-plaintext highlighter-rouge">-ioiscomplete</code>, e.g. <code class="language-plaintext highlighter-rouge">KeePass.exe "dropbox:///Account/Database.kdbx" -ioiscomplete</code>.</li>
+  <li><strong>Trigger:</strong> instead of the action <code class="language-plaintext highlighter-rouge">Open database file</code> use <code class="language-plaintext highlighter-rouge">Execute command line / URL</code> with <code class="language-plaintext highlighter-rouge">KeePass.exe</code> as file and <code class="language-plaintext highlighter-rouge">"&lt;KeeAnywhere URL&gt;" -ioiscomplete</code> as arguments.</li>
+</ul>
+
+<p>On Linux use <code class="language-plaintext highlighter-rouge">keepass2</code> (KeePass package of your distribution) or <code class="language-plaintext highlighter-rouge">mono KeePass.exe</code> (portable KeePass) instead of <code class="language-plaintext highlighter-rouge">KeePass.exe</code>.</p>
+
+<h2 id="rename-an-account">Rename an account</h2>
+<p>Steps to rename an account:</p>
+
+<ol>
+  <li>
+    <p>go to <code class="language-plaintext highlighter-rouge">Tools - KeeAnywhere Settings...</code></p>
+  </li>
+  <li>
+    <p>select an account by single-click</p>
+  </li>
+  <li>
+    <p>single-click this selected account again (like in Windows Explorer). Do not be too fast - it will not be recognized as double-click.</p>
+  </li>
+  <li>
+    <p>The account name changes to an input field</p>
+  </li>
+  <li>
+    <p>Type your changes</p>
+  </li>
+  <li>
+    <p>Press <Enter> to save changes; Press <Esc> to cancel changes.</Esc></Enter></p>
+  </li>
+</ol>
+
+<h2 id="edit-account">Edit an account</h2>
+<p>Starting with version 2.4.0 accounts of <code class="language-plaintext highlighter-rouge">S3 Object Storage</code>, <code class="language-plaintext highlighter-rouge">Azure Blob Storage</code>, <code class="language-plaintext highlighter-rouge">Azure File Storage</code> and <code class="language-plaintext highlighter-rouge">Google Cloud Storage</code> can be edited, e.g. to change keys, endpoint, region or bucket: go to <code class="language-plaintext highlighter-rouge">Tools - KeeAnywhere Settings...</code>, select the account and click <code class="language-plaintext highlighter-rouge">Edit...</code> (or double-click the account). Change the settings and click <code class="language-plaintext highlighter-rouge">OK</code> - the connection is tested before saving. If the test fails (e.g. because the service is temporarily unreachable), KeeAnywhere asks whether to save the account anyway.</p>
+
+<ul>
+  <li>The account name stays the same, so the URLs of your databases keep working.</li>
+  <li>Azure: the storage account name can’t be changed - add a new account for another storage account.</li>
+  <li>Google Cloud Storage: leave the key file empty to keep the current key.</li>
+  <li>Accounts that are authorized by signing in to the provider (Box, Dropbox, Google Drive, HiDrive, OneDrive) can’t be edited - use <code class="language-plaintext highlighter-rouge">Check</code> to renew the authorization.</li>
+</ul>
+
+<h2 id="using-a-proxy">Using a proxy</h2>
+<p>KeeAnywhere supports KeePass’s Proxy settings. Go to <code class="language-plaintext highlighter-rouge">Tools - Options...</code>, select <code class="language-plaintext highlighter-rouge">Advanced</code> tab and click on <code class="language-plaintext highlighter-rouge">Proxy...</code> in the lower right corner. Here you can set your proxy settings which are also used by KeeAnywhere.</p>
+
+<h2 id="how-it-works">How KeeAnywhere accesses your cloud storage</h2>
+<ul>
+  <li><strong>When:</strong> KeeAnywhere only accesses your cloud storage when KeePass asks for it - when you open, save or synchronize a database (also via URL, triggers or other plugins) and when you browse in the <code class="language-plaintext highlighter-rouge">Open from Cloud Drive...</code> dialog. Nothing happens in the background.</li>
+  <li><strong>Connection:</strong> There is no permanent connection. Each operation consists of single HTTPS requests to the provider’s API. KeeAnywhere doesn’t store your password - only an authorization token, which is used to request a short-lived access token when needed (for S3 and Azure: the access key).</li>
+  <li><strong>Opening:</strong> The complete database file is downloaded.</li>
+  <li><strong>Saving:</strong> Before saving, KeePass checks whether the database in the cloud has been changed in the meantime (e.g. on another computer) and offers to synchronize (merge) both versions. Then the complete database file is uploaded and replaces the file in the cloud - so a versioning of your provider keeps the previous versions. Afterwards KeePass reads the file again to verify it.</li>
+  <li><strong>Merging</strong> of two versions only happens via KeePass’ synchronization (see <a href="#synchronization">Synchronization</a>), never automatically by KeeAnywhere.</li>
+  <li><strong>Offline Cache</strong> and <strong>Automatic Backup</strong> (if enabled) add further steps when opening and saving - see <a href="#offline-caching">Offline Caching</a> and <a href="#automatic-backup">Automatic Backup</a>.</li>
+</ul>
+
+<h2 id="synchronization">Synchronization</h2>
+<p>If you like to synchronize two databases in different locations, you can synchronize these two databases. This works with KeePass built-in functions and is described in details <a class="external" target="_blank" rel="noopener noreferrer" href="https://keepass.info/help/v2/sync.html">here</a></p>
+
+<h2 id="automatic-backup">Automatic backup</h2>
+<p>KeeAnywhere offers a simple automatic backup. Activate this feature in KeeAnywhere settings.
+You decide, whether you want a backup in your cloud drive (online) and/or locally stored on your database (offline).</p>
+
+<p>Backups are created <strong>each time you save</strong> the database:</p>
+
+<ul>
+  <li><strong>Online (remote) backup:</strong> before the new version is uploaded, the previous file is copied <em>in your cloud storage</em> (via the provider’s API, so the database is not downloaded and uploaded again).</li>
+  <li><strong>Local backup:</strong> the saved database is copied to the local backup folder - the previous copy is renamed to a backup file. The backup folder contains one subfolder per account, and below it the folders of your cloud storage (e.g. backups of <code class="language-plaintext highlighter-rouge">Work/Passwords.kdbx</code> are stored in <code class="language-plaintext highlighter-rouge">&lt;account&gt;/Work</code>). Databases in the root folder of the account are backed up directly in the account’s subfolder.
+<em>Note:</em> up to version 2.3.0, backups of all databases of an account were stored directly in the account’s subfolder - databases with the same name in different cloud folders shared (and rotated) their backups. These older backups are not removed automatically; delete them manually if you don’t need them anymore.</li>
+</ul>
+
+<p>Backups automatically get rotated: only the given number of copies is kept.</p>
+
+<p>The name of your backup files are auto-generated and cannot be changed: they are derived from your database filename ({yourdatabasename}<em>Backup</em>{timestamp}.kdbx - other files saved beside the database keep their extension).</p>
+
+<h2 id="offline-caching">Offline caching</h2>
+<p>If you frequently work offline, now you can activate offline caching. Activate this feature in KeeAnywhere settings. If you now open a database from a cloud drive which is not available (because you are disconnected), the cached database is opened for you. You can even do changes and save it! This completely works transparent for you: you don’t have to care of anything.</p>
+
+<p>How it works:</p>
+
+<ul>
+  <li><strong>Opening:</strong> if your cloud storage is reachable, the database is downloaded and stored in the cache. Otherwise the cached database is opened and a message is shown.</li>
+  <li><strong>Saving:</strong> the database is saved to the cache first, then uploaded. If the upload fails, a message is shown - the changes are safe in the cache.</li>
+  <li><strong>Back online:</strong> on the next save, or when opening a database whose cloud version is unchanged, the cached changes are uploaded to your cloud storage.</li>
+  <li><strong>Conflict:</strong> if both the cached and the cloud version have been changed, KeeAnywhere opens the cached version and both versions have to be merged once - see <a href="troubleshooting#offline-cache-conflict-opening-database">Troubleshooting</a>.</li>
+</ul>
+
+
+    <p class="page-meta">Something wrong or outdated? <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/edit/master/docs/_use/advanced_topics.md">Edit this page on GitHub</a>. Problem with KeeAnywhere? <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/new/choose">Report a bug</a></p>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-brand">
+        <a class="brand-footer" href="/">
+          <img src="/assets/images/KeeAnywhere.svg" width="28" height="28" alt="">
+          <span>KeeAnywhere</span>
+        </a>
+        <p>A cloud storage provider plugin for KeePass Password Safe</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Use">
+        <h2>Use</h2>
+        <ul>
+          <li><a href="/install">Install</a></li>
+          <li><a href="/use/start">Documentation</a></li>
+          <li><a href="/use/faq">FAQ</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/security/policy">Security policy</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Get involved">
+        <h2>Get involved</h2>
+        <ul>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere">GitHub</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/new/choose">Report a bug</a></li>
+          <li><a href="/contribute">Contribute</a></li>
+          <li><a href="/donate">Donate</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://daniel-boelts.de/imprint">Imprint</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Made by <a class="external" target="_blank" rel="noopener noreferrer me" href="https://daniel-boelts.de">Daniel Bölts</a> (Kyrodan, <a class="external" target="_blank" rel="noopener noreferrer me" href="https://mastodon.social/@kyrodan">on Mastodon</a>). This is a private non-commercial web site without cookies, tracking or external resources. It is provided for information purposes only.</span>
+      <span>The source code is licensed under the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/LICENSE">MIT license</a>, the logo under <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/branding/README.md#license">CC BY 4.0</a>.</span>
+      <span>All product names and trademarks are the property of their respective owners. See <a href="/terms#trademarks">Terms of Use</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>KeeAnywhere 2.4.0 | KeeAnywhere</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="KeeAnywhere 2.4.0" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Not released yet" />
+<meta property="og:description" content="Not released yet" />
+<link rel="canonical" href="https://staging.keeanywhere.de/changelog/2.4.0/" />
+<meta property="og:url" content="https://staging.keeanywhere.de/changelog/2.4.0/" />
+<meta property="og:site_name" content="KeeAnywhere" />
+<meta property="og:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="twitter:title" content="KeeAnywhere 2.4.0" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Not released yet","headline":"KeeAnywhere 2.4.0","image":"https://staging.keeanywhere.de/assets/images/social-preview.png","url":"https://staging.keeanywhere.de/changelog/2.4.0/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  <!-- staging build (staging.keeanywhere.de): keep it out of search engines -->
+  <meta name="robots" content="noindex, nofollow">
+  
+  
+  <!-- Mastodon shows the author of shared links -->
+  <meta name="fediverse:creator" content="@kyrodan@mastodon.social">
+  
+  
+  <!-- Mastodon verifies the website link in the profile (green check mark) -->
+  <link rel="me" href="https://mastodon.social/@kyrodan">
+  
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#103f5f">
+  <script>
+    /* Apply stored theme (light/dark) before rendering to avoid flashing. */
+    (function () {
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=53024333928879cc0261578a9e1cd6e047376e0f">
+  <script src="/assets/js/site.js?v=53024333928879cc0261578a9e1cd6e047376e0f" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  
+  <div class="staging-note" role="note">Preview (staging) - not the published website. <a href="https://keeanywhere.de/changelog/2.4.0/">Open on keeanywhere.de</a></div>
+  
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/images/KeeAnywhere.svg" width="40" height="40" alt="">
+        <span>KeeAnywhere</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main">
+        <a class="nav-item" href="/use/start">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-icon header-github" href="https://github.com/Kyrodan/KeeAnywhere" target="_blank" rel="noopener noreferrer" aria-label="KeeAnywhere on GitHub (opens in new tab)" title="KeeAnywhere on GitHub"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <button type="button" id="theme-toggle" class="header-icon theme-toggle" hidden><svg class="icon icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg><svg class="icon icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+        <a class="btn-install" href="/install"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="btn-install-text">Install</span><span class="sr-only btn-install-sr"> KeeAnywhere</span></a>
+
+        <details class="nav-mobile">
+          <summary aria-label="Menu"></summary>
+          <nav aria-label="Main">
+            <a class="nav-item" href="/use/start">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="page-banner">
+    <div class="container">
+      <h1 class="project-name">KeeAnywhere 2.4.0</h1>
+      
+      <p class="project-tagline">Not released yet</p>
+      
+    </div>
+  </div>
+  
+
+  <main id="content" class="container main-content">
+    
+    <div><details class="version-picker"><summary>Other versions</summary><ul><li><a href="/changelog/2.4.0/" aria-current="page"><span>2.4.0</span><span class="version-picker-date">not released yet</span></a></li><li><a href="/changelog/2.3.0/"><span>2.3.0</span><span class="version-picker-date">released 2026-11-26</span></a></li><li><a href="/changelog/2.2.1/"><span>2.2.1</span><span class="version-picker-date">released 2026-11-24</span></a></li><li><a href="/changelog/2.2.0/"><span>2.2.0</span><span class="version-picker-date">released 2026-11-24</span></a></li><li><a href="/changelog/2.1.0/"><span>2.1.0</span><span class="version-picker-date">released 2024-06-17</span></a></li><li><a href="/changelog/2.0.3/"><span>2.0.3</span><span class="version-picker-date">released 2021-05-21</span></a></li><li><a href="/changelog/2.0.2/"><span>2.0.2</span><span class="version-picker-date">released 2021-05-21</span></a></li><li><a href="/changelog/2.0.0/"><span>2.0.0</span><span class="version-picker-date">released 2021-05-18</span></a></li><li><a href="/changelog/1.6.0/"><span>1.6.0</span><span class="version-picker-date">released 2020-01-08</span></a></li><li><a href="/changelog/1.5.1/"><span>1.5.1</span><span class="version-picker-date">released 2018-10-19</span></a></li><li><a href="/changelog/1.5.0/"><span>1.5.0</span><span class="version-picker-date">released 2018-09-20</span></a></li><li><a href="/changelog/1.4.1/"><span>1.4.1</span><span class="version-picker-date">released 2017-06-02</span></a></li><li><a href="/changelog/1.4.0/"><span>1.4.0</span><span class="version-picker-date">released 2017-05-31</span></a></li><li><a href="/changelog/1.3.1/"><span>1.3.1</span><span class="version-picker-date">released 2017-01-02</span></a></li><li><a href="/changelog/1.3.0/"><span>1.3.0</span><span class="version-picker-date">released 2016-09-01</span></a></li><li><a href="/changelog/1.2.0/"><span>1.2.0</span><span class="version-picker-date">released 2016-07-28</span></a></li><li><a href="/changelog/1.1.0/"><span>1.1.0</span><span class="version-picker-date">released 2016-06-15</span></a></li><li><a href="/changelog/1.0.0/"><span>1.0.0</span><span class="version-picker-date">released 2016-01-28</span></a></li><li><a href="/changelog/0.2.0-alpha/"><span>0.2.0-alpha</span><span class="version-picker-date">released 2015-12-19</span></a></li><li><a href="/changelog/0.1.0-alpha/"><span>0.1.0-alpha</span><span class="version-picker-date">released 2015-12-06</span></a></li></ul></details></div>
+
+<div class="changelog">
+
+  <h3 id="modernized-more-compatible-better-maintained">Modernized. More compatible. Better maintained.</h3>
+
+  <p>The biggest KeeAnywhere release ever - more than twice as many changes as any release before.</p>
+
+  <ul>
+    <li>
+      <p>🐧 <strong>Linux support</strong><br />
+The most requested feature since 2016 has finally arrived: KeeAnywhere now runs on Linux with Mono, with the official portable KeePass as well as with the KeePass packages of Linux distributions. Many thanks to everyone who reported, analyzed and tested over the years - especially <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/vossim">@vossim</a>, <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/tburba">@tburba</a> and <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Idah00">@Idah00</a>.</p>
+    </li>
+    <li>
+      <p>🛡️ <strong>Reliability and security</strong><br />
+A thorough code review (<a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a>) fixed 31 of 32 findings, including several cases of data loss. Unit tests now check the logic with every build, and 24 unused libraries are gone.</p>
+    </li>
+    <li>
+      <p>🔏 <strong>Release integrity</strong><br />
+Every release file is built by GitHub Actions directly from the source code and comes with a build provenance attestation - and releases are immutable. <a href="/install#verify">How to verify a download</a></p>
+    </li>
+    <li>
+      <p>🎨 <strong>Rebranding</strong><br />
+A fresh logo of its own: a padlock with a cloud.</p>
+    </li>
+    <li>
+      <p>📦 <strong>New recommended installation</strong><br />
+The ZIP file (DLL version) is now the recommended way to install KeeAnywhere, as recommended by KeePass. The PLGX file keeps working - <a href="/install#updating">Updating</a> shows how to switch. Chocolatey switches automatically (close KeePass before updating).</p>
+    </li>
+  </ul>
+
+  <h3 id="new">New</h3>
+
+  <ul>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/174">#174</a> File dialog: opens the last used folder of the account</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/248">#248</a> S3: optional fixed bucket (or bucket and folder) - the permission <code class="language-plaintext highlighter-rouge">s3:ListAllMyBuckets</code> isn’t needed then</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/324">#324</a> HiDrive: the file dialog starts at the HiDrive root, so Common folders (<code class="language-plaintext highlighter-rouge">public</code>) can be opened; existing database paths keep working</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/391">#391</a> OneDrive (restricted): new account type with access to the app folder <code class="language-plaintext highlighter-rouge">Apps/KeeAnywhere</code> only</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/426">#426</a> Settings: the shortcut of “Open from Cloud Drive” (default <code class="language-plaintext highlighter-rouge">Ctrl+Alt+O</code>) can be changed, removed or reset to default - e.g. if it blocks typing characters with <code class="language-plaintext highlighter-rouge">AltGr+O</code> (Polish keyboard layout)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/511">#511</a> Release: verifiable release files and immutable releases (see note above)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/512">#512</a> Distribution: the ZIP file (DLL version) is the recommended way to install KeeAnywhere now, as recommended by KeePass (see note above); the Chocolatey package installs the DLL version and removes the PLGX file of older versions</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/525">#525</a> Settings: S3, Azure and Google Cloud Storage accounts can be edited (e.g. to change keys or settings); an account can be saved although the connection test failed (after a confirmation)</li>
+  </ul>
+
+  <h3 id="fixed">Fixed</h3>
+
+  <ul>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: the PLGX referenced build-time analyzer files of the AWS SDK that are not shipped - KeePass on Mono could fail to load the plugin (“Attempted to perform an unauthorized operation”)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: the PLGX couldn’t be compiled with Mono (“Operation is not valid due to the current state of the object”), e.g. with the KeePass packages of Linux distributions - one PLGX works on Windows and Linux now</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: OneDrive didn’t work with Mono (Windows-only HTTP stack) - OneDrive uses the same HTTP stack as the other providers now</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: the buttons of the account list in the settings were cut off</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/507">#507</a> KeeAnywhere could not be loaded after an update if no application is registered for https links (“Application not found”) - the changelog is only shown if possible now; when adding an account, the URL to open manually is shown if the browser cannot be opened</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/510">#510</a> The build tool PlgxTool.exe is no longer contained in the ZIP and PLGX files</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/529">#529</a> Chocolatey: installing without administrator rights (e.g. with UniGetUI) reported success although nothing was copied to KeePass in <em>Program Files</em> - the installation fails with an error message now</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Accounts: if the account configuration couldn’t be read (e.g. an unknown account type, or secrets that can’t be decrypted on another computer), it was overwritten on exit with an empty list or with accounts without secrets - all accounts were lost. It isn’t saved in this case anymore; a broken or truncated account file no longer prevents KeeAnywhere from starting, and the file is written safely</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Offline cache: changes saved while the cloud was unreachable were never uploaded when the database was opened online again</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Saving: after a timeout set with the connection property <code class="language-plaintext highlighter-rouge">Timeout</code>, KeePass reported an error but the upload continued in the background - when saving again, the older version could overwrite the newer one. Saving waits for the upload now (still at most 5 minutes per request); <code class="language-plaintext highlighter-rouge">Timeout</code> applies to opening only</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Backup: local backups of databases with the same name in different cloud folders (e.g. <code class="language-plaintext highlighter-rouge">Work/Passwords.kdbx</code> and <code class="language-plaintext highlighter-rouge">Home/Passwords.kdbx</code>) overwrote each other - the local backup folder contains the cloud folders now. Older backups stay in the account’s folder</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> File dialog: double-clicking an existing file in “Save to Cloud Drive” overwrote it without confirmation</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> File dialog: a <code class="language-plaintext highlighter-rouge">%</code> in a file name opened another file (e.g. <code class="language-plaintext highlighter-rouge">Pass%20words.kdbx</code> opened <code class="language-plaintext highlighter-rouge">Pass words.kdbx</code>)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> OneDrive: files in the root folder with a name like <code class="language-plaintext highlighter-rouge">a%20b.kdbx</code> could not be opened</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Box, HiDrive: the authorization response wasn’t checked to belong to the request (missing <code class="language-plaintext highlighter-rouge">state</code>) - another local program could have made KeeAnywhere add a foreign account</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Accounts: after switching the account storage location, the accounts stayed in the previous location (unencrypted in <code class="language-plaintext highlighter-rouge">KeePass.config.xml</code> or encrypted in <code class="language-plaintext highlighter-rouge">KeeAnywhere.Accounts.json</code>) - they are removed now</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Proxy: Google Drive and Google Cloud Storage ignored the proxy settings of KeePass; changed proxy settings applied to OneDrive only after restarting KeePass</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Opening a database: the download of some providers (e.g. Dropbox, S3, Box) wasn’t covered by the timeout and could block KeePass</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> OneDrive, HiDrive: requests timed out after 100 seconds instead of 5 minutes - big databases on slow connections failed (see <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/139">#139</a>)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Offline cache: after “Clear Offline Cache”, saving and opening databases failed until KeePass was restarted</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> File dialog: changing the file filter while loading, clicking OK after a failed folder listing, two files with the same name (Google Drive) or selecting a provider heading in the account list caused an unhandled exception</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Settings: errors while adding, editing or checking an account (e.g. no network connection) caused an unhandled exception (“Quit” closed KeePass); after a failed “Check” the settings stayed disabled. Google Drive, OneDrive: such errors left the authorization wait dialog open</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Settings: the groups of the account list multiplied with every change</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Box: no remote backups and no saving of new files for databases in the root folder; opening a missing file showed “Object reference not set to an instance of an object” instead of “file not found”</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Google Drive: files or folders with an apostrophe in the name (e.g. <code class="language-plaintext highlighter-rouge">Bob's.kdbx</code>) couldn’t be opened or saved; shortcuts could break the folder listing</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> S3: accounts of S3 compatible services added with 2.0 or 2.1 failed with “The given key was not present in the dictionary”</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> S3, Azure, Google Cloud Storage: adding an existing account again or re-authorizing it lost the new settings (e.g. S3 session token, region or endpoint)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Azure: the account dialog was shown in a background thread (e.g. pasting the access key could fail, the dialog wasn’t modal to the settings)</li>
+    <li>Chocolatey: KeePass not registered as installed program was not found via <code class="language-plaintext highlighter-rouge">PATH</code></li>
+    <li>S3: saving into a folder that exists only as key prefix (without folder object, e.g. files uploaded with the AWS CLI) failed with “404 Not Found”</li>
+    <li>HiDrive: the account had to be authorized again about every 60 days - the refresh token HiDrive renews shortly before it expires is stored now</li>
+    <li>Google Cloud Storage: the dialog to select the key file could appear behind the account dialog</li>
+  </ul>
+
+  <h3 id="improved">Improved</h3>
+
+  <ul>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: if the web browser can’t be opened when adding an account, the authorization URL is copied to the clipboard (Windows: “Copy URL” button as before)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/18">#18</a> Linux: Box is available on Linux again (it was hidden since its authorization used the integrated browser)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/106">#106</a> Error messages explain how to re-authorize an account if its authorization is no longer valid (e.g. expired or revoked token), and if an Azure access key or SAS token is wrong or expired</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/508">#508</a> OneDrive: opening and saving is faster - the path resolution is cached per account</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/513">#513</a> Chocolatey: the package icon is loaded from keeanywhere.de (the RawGit CDN was discontinued)</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/514">#514</a> Rebranding: new KeeAnywhere logo, a padlock with a cloud - an own design instead of the previous logo based on a third-party OneDrive icon; window icons are sharp with display scaling</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Box: opening and saving is faster - connections are reused instead of opening a new connection for every request</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> S3: the session token is stored encrypted like the secret key (account storage location “Local User Secure Store”). <em>Note:</em> after downgrading to an older version, the session token has to be entered again</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Smaller download: 24 unused libraries were removed from the ZIP and PLGX files</li>
+    <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/532">#532</a> Development: unit tests (e.g. URLs of the file dialog, local backup folders) run with every build (CI and <code class="language-plaintext highlighter-rouge">build.cmd</code>)</li>
+    <li>Storage providers: current logos of Google Drive, OneDrive, Box and HiDrive; the icons are displayed sharp and with smooth edges in the account lists; the providers are sorted alphabetically and the account list shows the readable provider name</li>
+    <li>S3: the provider is named “S3 Object Storage” and shown with a neutral icon, as it supports Amazon S3 and S3 compatible services</li>
+    <li>Release: the file <code class="language-plaintext highlighter-rouge">SHA256SUMS.txt</code> is no longer attached - the release page shows the SHA256 checksum next to each file</li>
+  </ul>
+
+</div>
+
+<nav class="version-nav" aria-label="Versions"><a href="/changelog/2.3.0/">&larr; 2.3.0</a><span></span></nav>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-brand">
+        <a class="brand-footer" href="/">
+          <img src="/assets/images/KeeAnywhere.svg" width="28" height="28" alt="">
+          <span>KeeAnywhere</span>
+        </a>
+        <p>A cloud storage provider plugin for KeePass Password Safe</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Use">
+        <h2>Use</h2>
+        <ul>
+          <li><a href="/install">Install</a></li>
+          <li><a href="/use/start">Documentation</a></li>
+          <li><a href="/use/faq">FAQ</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/security/policy">Security policy</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Get involved">
+        <h2>Get involved</h2>
+        <ul>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere">GitHub</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/new/choose">Report a bug</a></li>
+          <li><a href="/contribute">Contribute</a></li>
+          <li><a href="/donate">Donate</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://daniel-boelts.de/imprint">Imprint</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Made by <a class="external" target="_blank" rel="noopener noreferrer me" href="https://daniel-boelts.de">Daniel Bölts</a> (Kyrodan, <a class="external" target="_blank" rel="noopener noreferrer me" href="https://mastodon.social/@kyrodan">on Mastodon</a>). This is a private non-commercial web site without cookies, tracking or external resources. It is provided for information purposes only.</span>
+      <span>The source code is licensed under the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/LICENSE">MIT license</a>, the logo under <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/branding/README.md#license">CC BY 4.0</a>.</span>
+      <span>All product names and trademarks are the property of their respective owners. See <a href="/terms#trademarks">Terms of Use</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
