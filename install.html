@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Installation | KeeAnywhere</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Installation" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Get KeeAnywhere running in a few minutes" />
+<meta property="og:description" content="Get KeeAnywhere running in a few minutes" />
+<link rel="canonical" href="https://staging.keeanywhere.de/install.html" />
+<meta property="og:url" content="https://staging.keeanywhere.de/install.html" />
+<meta property="og:site_name" content="KeeAnywhere" />
+<meta property="og:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://staging.keeanywhere.de/assets/images/social-preview.png" />
+<meta property="twitter:title" content="Installation" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Get KeeAnywhere running in a few minutes","headline":"Installation","image":"https://staging.keeanywhere.de/assets/images/social-preview.png","url":"https://staging.keeanywhere.de/install.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  <!-- staging build (staging.keeanywhere.de): keep it out of search engines -->
+  <meta name="robots" content="noindex, nofollow">
+  
+  
+  <!-- Mastodon shows the author of shared links -->
+  <meta name="fediverse:creator" content="@kyrodan@mastodon.social">
+  
+  
+  <!-- Mastodon verifies the website link in the profile (green check mark) -->
+  <link rel="me" href="https://mastodon.social/@kyrodan">
+  
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#103f5f">
+  <script>
+    /* Apply stored theme (light/dark) before rendering to avoid flashing. */
+    (function () {
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=fa1ee8560286dd75bdfab7995f8dd353f8edb85e">
+  <!-- the two faces every page uses: loaded early, so the text doesn't shift when the font arrives -->
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/assets/js/site.js?v=fa1ee8560286dd75bdfab7995f8dd353f8edb85e" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  
+  <div class="staging-note" role="note">Preview (staging) - not the published website. <a href="https://keeanywhere.de/install.html">Open on keeanywhere.de</a></div>
+  
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/images/KeeAnywhere.svg" width="40" height="40" alt="">
+        <span>KeeAnywhere</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main">
+        <a class="nav-item" href="/use/start">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-icon header-github" href="https://github.com/Kyrodan/KeeAnywhere" target="_blank" rel="noopener noreferrer" aria-label="KeeAnywhere on GitHub (opens in new tab)" title="KeeAnywhere on GitHub"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <button type="button" id="theme-toggle" class="header-icon theme-toggle" hidden><svg class="icon icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg><svg class="icon icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+        <a class="btn-install" href="/install" aria-label="Install KeeAnywhere"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="btn-install-text">Install</span></a>
+
+        <details class="nav-mobile">
+          <summary aria-label="Menu"></summary>
+          <nav aria-label="Main">
+            <a class="nav-item" href="/use/start">Docs</a>
+<a class="nav-item" href="/contribute">Contribute</a>
+<a class="nav-item" href="/donate">Donate</a>
+
+
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="page-banner">
+    <div class="container">
+      <h1 class="project-name">Installation</h1>
+      
+      <p class="project-tagline">Get KeeAnywhere running in a few minutes</p>
+      
+    </div>
+  </div>
+  
+
+  <main id="content" class="container main-content">
+    
+    
+<p>The latest version is <strong>v2.3.0</strong> (<a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/releases/tag/v2.3.0">release page</a>, the SHA256 checksum is shown next to each file).</p>
+
+<h1 id="choose">Choose your operating system</h1>
+
+<div class="tabs tabs-platform" data-tabs="" data-tabs-label="Platform">
+
+  <section class="tab-panel" id="windows" data-tab-title="Windows" data-platform="windows">
+
+    <h2 id="windows-heading">Windows</h2>
+
+    <p><strong>You need:</strong> KeePass 2.62 or newer and .NET Framework 4.8 or newer. Then choose how to install KeeAnywhere:</p>
+
+    <div class="tabs tabs-channel" data-tabs="" data-tabs-label="Installation on Windows">
+
+      <section class="tab-panel" id="chocolatey" data-tab-title="Chocolatey" data-tab-badge="Recommended">
+
+        <h3 id="chocolatey-heading">Chocolatey</h3>
+
+        <p>The package is provided by me together with every release, so it’s updated first. <a class="external" target="_blank" rel="noopener noreferrer" href="https://chocolatey.org/">Chocolatey</a> installs KeeAnywhere - and KeePass, if it isn’t installed yet.</p>
+
+        <ol class="steps">
+          <li><strong>Open a command shell as administrator</strong> - needed if KeePass is installed in <em>Program Files</em>.</li>
+          <li>
+            <p><strong>Install</strong> the package:</p>
+
+            <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>choco install keepass-plugin-keeanywhere
+</code></pre></div>            </div>
+          </li>
+          <li><strong>Start KeePass</strong> and <a href="#check">check the installation</a>. Updates later: <code class="language-plaintext highlighter-rouge">choco upgrade keepass-plugin-keeanywhere</code>.</li>
+        </ol>
+
+        <div class="callout">
+          <p><strong>Using UniGetUI or another graphical package manager?</strong> They run Chocolatey without administrator rights by default - choose to install (or update) the package as administrator. Starting with version 2.4.0 the installation fails with an error message if the plugin can’t be copied; older versions reported success although nothing was installed.</p>
+        </div>
+
+      </section>
+
+      <section class="tab-panel" id="zip" data-tab-title="ZIP file">
+
+        <h3 id="zip-file-manual">ZIP file (manual)</h3>
+
+        <p>The DLL version, <a class="external" target="_blank" rel="noopener noreferrer" href="https://keepass.info/help/v2_dev/plg_index.html#plgx">recommended by KeePass</a> for security reasons. KeePass plugins are installed in the <code class="language-plaintext highlighter-rouge">Plugins</code> folder next to <code class="language-plaintext highlighter-rouge">KeePass.exe</code>, e.g. <code class="language-plaintext highlighter-rouge">C:\Program Files\KeePass Password Safe 2\Plugins</code>.</p>
+
+        <ol class="steps">
+          <li><strong>Close KeePass.</strong></li>
+          <li><strong>Download</strong> the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.3.0/KeeAnywhere-2.3.0.zip">ZIP file</a> (v2.3.0).</li>
+          <li><strong>Unpack</strong> it into the subfolder <code class="language-plaintext highlighter-rouge">Plugins\KeeAnywhere</code> - create it, if it doesn’t exist. Never unpack it directly into the <code class="language-plaintext highlighter-rouge">Plugins</code> folder or the KeePass program folder.</li>
+          <li><strong>Start KeePass</strong> and <a href="#check">check the installation</a>.</li>
+        </ol>
+
+      </section>
+
+      <section class="tab-panel" id="scoop" data-tab-title="Scoop">
+
+        <h3 id="scoop-heading">Scoop</h3>
+
+        <p><a class="external" target="_blank" rel="noopener noreferrer" href="https://scoop.sh/">Scoop</a> is an <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/ScoopInstaller/Scoop/wiki/Chocolatey-Comparison">alternative to Chocolatey</a>. KeeAnywhere is available in Scoop’s <em>extras</em> bucket.</p>
+
+        <ol class="steps">
+          <li>
+            <p><strong>Add the extras bucket</strong> in PowerShell:</p>
+
+            <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>scoop bucket add extras
+</code></pre></div>            </div>
+          </li>
+          <li>
+            <p><strong>Install</strong> the package:</p>
+
+            <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>scoop install keepass-plugin-keeanywhere
+</code></pre></div>            </div>
+          </li>
+          <li>
+            <p><strong>Start KeePass</strong> and <a href="#check">check the installation</a>.</p>
+          </li>
+        </ol>
+
+        <div class="callout">
+          <p>The Scoop package is maintained by the Scoop community and may be updated later than the other distributions.</p>
+        </div>
+
+      </section>
+
+      <section class="tab-panel" id="plgx" data-tab-title="PLGX file">
+
+        <h3 id="plgx-file-manual">PLGX file (manual)</h3>
+
+        <p>For custom KeePass builds. KeePass compiles the PLGX file itself at the next start. Use either the PLGX file or the ZIP file - never both at the same time.</p>
+
+        <ol class="steps">
+          <li><strong>Close KeePass.</strong></li>
+          <li><strong>Download</strong> the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.3.0/KeeAnywhere-2.3.0.plgx">PLGX file</a> (v2.3.0).</li>
+          <li><strong>Copy</strong> it into the <code class="language-plaintext highlighter-rouge">Plugins</code> folder next to <code class="language-plaintext highlighter-rouge">KeePass.exe</code>.</li>
+          <li><strong>Start KeePass</strong> - it compiles KeeAnywhere now, which takes a moment - and <a href="#check">check the installation</a>.</li>
+        </ol>
+
+      </section>
+
+    </div>
+
+  </section>
+
+  <section class="tab-panel" id="linux" data-tab-title="Linux" data-platform="linux">
+
+    <h2 id="linux-heading">Linux</h2>
+
+    <div class="coming-soon">
+      <p class="coming-soon-label"><strong>Coming in 2.4.0</strong> <span>Linux is supported starting with the next version.</span> <a href="/changelog/2.4.0/">What's coming in 2.4.0</a></p>
+      <div class="coming-soon-content" inert="">
+
+        <p>KeeAnywhere runs on Linux with <a class="external" target="_blank" rel="noopener noreferrer" href="https://www.mono-project.com/">Mono</a>. <strong>You need:</strong> Mono (e.g. the package <code class="language-plaintext highlighter-rouge">mono-complete</code>), KeePass 2.62 or newer and - for adding accounts - a web browser that can be opened via <code class="language-plaintext highlighter-rouge">xdg-open</code> (package <code class="language-plaintext highlighter-rouge">xdg-utils</code>; otherwise KeeAnywhere copies the authorization URL to the clipboard). Then choose your KeePass - use only one variant:</p>
+
+        <div class="tabs tabs-channel" data-tabs="" data-tabs-label="Installation on Linux">
+
+          <section class="tab-panel" id="linux-portable" data-tab-title="Portable KeePass" data-tab-badge="Recommended">
+
+            <h3 id="official-portable-keepass">Official portable KeePass</h3>
+
+            <p>The ZIP file from <a class="external" target="_blank" rel="noopener noreferrer" href="https://keepass.info/download.html">keepass.info</a>, started with <code class="language-plaintext highlighter-rouge">mono KeePass.exe</code> - always the current KeePass, independent of your distribution.</p>
+
+            <ol class="steps">
+              <li><strong>Close KeePass.</strong></li>
+              <li><strong>Download</strong> the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.3.0/KeeAnywhere-2.3.0.zip">ZIP file</a> (v2.3.0).</li>
+              <li><strong>Unpack</strong> it into the subfolder <code class="language-plaintext highlighter-rouge">Plugins/KeeAnywhere</code> of your KeePass folder.</li>
+              <li><strong>Start KeePass</strong> with <code class="language-plaintext highlighter-rouge">mono KeePass.exe</code> and <a href="#check">check the installation</a>.</li>
+            </ol>
+
+          </section>
+
+          <section class="tab-panel" id="linux-package" data-tab-title="KeePass of your distribution">
+
+            <h3 id="keepass-package-of-your-distribution">KeePass package of your distribution</h3>
+
+            <p>E.g. <code class="language-plaintext highlighter-rouge">keepass2</code>. Some distributions ship an older KeePass (e.g. Ubuntu 24.04: 2.47) - then use the official portable KeePass.</p>
+
+            <ol class="steps">
+              <li><strong>Close KeePass.</strong></li>
+              <li><strong>Download</strong> the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.3.0/KeeAnywhere-2.3.0.plgx">PLGX file</a> (v2.3.0).</li>
+              <li>
+                <p><strong>Copy</strong> it into KeePass’ <code class="language-plaintext highlighter-rouge">Plugins</code> folder, e.g. <code class="language-plaintext highlighter-rouge">/usr/lib/keepass2/Plugins</code> (root permissions needed):</p>
+
+                <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo cp KeeAnywhere-*.plgx /usr/lib/keepass2/Plugins/
+</code></pre></div>                </div>
+              </li>
+              <li><strong>Start KeePass</strong> - it compiles KeeAnywhere now, which takes a moment - and <a href="#check">check the installation</a>.</li>
+            </ol>
+
+          </section>
+
+        </div>
+
+        <p>KeePass’ plugin cache on Linux is the folder <code class="language-plaintext highlighter-rouge">~/.local/share/KeePass/PluginCache</code>.</p>
+
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+<h1 id="check">Check the installation</h1>
+<p>After starting KeePass, check that</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Tools - Plugins...</code> lists KeeAnywhere,</li>
+  <li>the menu entry <code class="language-plaintext highlighter-rouge">Tools - KeeAnywhere Settings...</code> exists,</li>
+  <li>the menu entry <code class="language-plaintext highlighter-rouge">File - Open - Open from Cloud Drive...</code> exists.</li>
+</ul>
+
+<p>If KeePass reports an error or KeeAnywhere is missing, see <a href="/use/troubleshooting">Troubleshooting</a>. Next step: <a href="/use/first_use">add your first account</a>.</p>
+
+<h1 id="updating">Updating from an older version</h1>
+<ul>
+  <li><strong>ZIP file:</strong> close KeePass, delete the content of the folder <code class="language-plaintext highlighter-rouge">Plugins\KeeAnywhere</code> and unpack the new ZIP file into it.</li>
+  <li><strong>PLGX file:</strong> replace the old PLGX file in the <code class="language-plaintext highlighter-rouge">Plugins</code> folder with the new one.</li>
+  <li><strong>Switching from the PLGX file to the ZIP file:</strong> delete the old PLGX file (e.g. <code class="language-plaintext highlighter-rouge">KeeAnywhere.plgx</code> or <code class="language-plaintext highlighter-rouge">keepass-plugin-keeanywhere.plgx</code>) from the <code class="language-plaintext highlighter-rouge">Plugins</code> folder - otherwise KeeAnywhere is loaded twice.</li>
+  <li><strong>Chocolatey/Scoop:</strong> close KeePass and update the package as usual. Starting with version 2.4.0 the Chocolatey package installs the ZIP file (DLL version) into <code class="language-plaintext highlighter-rouge">Plugins\KeeAnywhere</code> and removes the PLGX file of older versions automatically.</li>
+</ul>
+
+<div class="callout callout-warning">
+  <p><strong>Used the ZIP file of an older version somewhere other than in <code class="language-plaintext highlighter-rouge">Plugins\KeeAnywhere</code>?</strong> (e.g. as a workaround for KeeAnywhere 2.1.0 with KeePass 2.62) Remove <strong>all</strong> of its files before installing the new version - otherwise old libraries may be loaded and KeeAnywhere cannot be loaded anymore (see <a href="/use/troubleshooting#plugin-cannot-be-loaded-after-an-update">Troubleshooting</a>):</p>
+  <ol>
+    <li>Close KeePass.</li>
+    <li>Remove all files of the old version (<code class="language-plaintext highlighter-rouge">KeeAnywhere.dll</code> and about 60 other DLL files like <code class="language-plaintext highlighter-rouge">Microsoft.Graph.dll</code>, <code class="language-plaintext highlighter-rouge">Box.V2.dll</code>, <code class="language-plaintext highlighter-rouge">Dropbox.Api.dll</code>, <code class="language-plaintext highlighter-rouge">Google.Apis*.dll</code>, …). Check the <code class="language-plaintext highlighter-rouge">Plugins</code> folder <strong>including all subfolders</strong> and the KeePass program folder itself (the folder containing <code class="language-plaintext highlighter-rouge">KeePass.exe</code>) - only KeePass’ own files should be there.</li>
+    <li>Delete the KeePass plugin cache: the folder <code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%\KeePass\PluginCache</code> (Linux: <code class="language-plaintext highlighter-rouge">~/.local/share/KeePass/PluginCache</code>).</li>
+    <li>Install the new version as described above.</li>
+  </ol>
+</div>
+
+<h1 id="verify">Verify a download</h1>
+
+<div class="coming-soon">
+  <p class="coming-soon-label"><strong>Coming in 2.4.0</strong> <span>Downloads can be verified starting with the next version.</span> <a href="/changelog/2.4.0/">What's coming in 2.4.0</a></p>
+  <div class="coming-soon-content" inert="">
+
+    <p>Starting with version 2.4.0, the release files (PLGX, ZIP and Chocolatey package) have a <a class="external" target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/actions/security-for-github-actions/using-artifact-attestations">build provenance attestation</a>: it proves that a file was built unmodified from this repository by its release workflow. To check a downloaded file, use the <a class="external" target="_blank" rel="noopener noreferrer" href="https://cli.github.com/">GitHub CLI</a>:</p>
+
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gh attestation verify KeeAnywhere-2.4.0.zip --repo Kyrodan/KeeAnywhere
+</code></pre></div>    </div>
+
+    <p>In addition, releases are <a class="external" target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases">immutable</a> starting with version 2.4.0: once published, their files and tag can’t be changed anymore. GitHub creates a release attestation for this, so you can check that a downloaded file is exactly the one published with the release:</p>
+
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gh release verify-asset v2.4.0 KeeAnywhere-2.4.0.zip --repo Kyrodan/KeeAnywhere
+</code></pre></div>    </div>
+
+    <p><em>Remarks:</em> The first check proves how the file was built (by the release workflow from the source code of this repository), the second that it wasn’t replaced after it was published. Neither proves that the code is free of bugs.</p>
+
+  </div>
+</div>
+
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-brand">
+        <a class="brand-footer" href="/">
+          <img src="/assets/images/KeeAnywhere.svg" width="28" height="28" alt="">
+          <span>KeeAnywhere</span>
+        </a>
+        <p>A cloud storage provider plugin for KeePass Password Safe</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Use">
+        <h2>Use</h2>
+        <ul>
+          <li><a href="/install">Install</a></li>
+          <li><a href="/use/start">Documentation</a></li>
+          <li><a href="/use/faq">FAQ</a></li>
+          <li><a href="/changelog/">Changelog</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/security/policy">Security policy</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Get involved">
+        <h2>Get involved</h2>
+        <ul>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere">GitHub</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/issues/new/choose">Report a bug</a></li>
+          <li><a href="/contribute">Contribute</a></li>
+          <li><a href="/donate">Donate</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms of use</a></li>
+          <li><a class="external" target="_blank" rel="noopener noreferrer" href="https://daniel-boelts.de/en/imprint/">Imprint</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Made by <a class="external" target="_blank" rel="noopener noreferrer me" href="https://daniel-boelts.de">Daniel Bölts</a> (Kyrodan, <a class="external" target="_blank" rel="noopener noreferrer me" href="https://mastodon.social/@kyrodan">on Mastodon</a>). This is a private non-commercial website without cookies, tracking or external resources. It is provided for information purposes only.</span>
+      <span>The source code is licensed under the <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/LICENSE">MIT license</a>, the logo under <a class="external" target="_blank" rel="noopener noreferrer" href="https://github.com/Kyrodan/KeeAnywhere/blob/master/branding/README.md#license">CC BY 4.0</a>.</span>
+      <span>All product names and trademarks are the property of their respective owners. See <a href="/terms#trademarks">Terms of use</a>.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+
+</html>
